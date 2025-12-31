@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Map - Points of Interest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🗺️ Interactive Map Explorer</h1>
+            <p>Discover amazing places around the world</p>
+        </div>
+
+        <div class="controls">
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search for a location...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="restaurant">🍽️ Restaurants</button>
+                <button class="filter-btn" data-category="park">🌳 Parks</button>
+                <button class="filter-btn" data-category="museum">🏛️ Museums</button>
+                <button class="filter-btn" data-category="landmark">🏰 Landmarks</button>
+            </div>
+            
+            <button class="locate-btn" id="locateBtn">📍 My Location</button>
+        </div>
+
+        <div id="map"></div>
+        <div class="no-results" id="noResults">No locations found matching your search.</div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
